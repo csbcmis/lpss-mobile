@@ -1,0 +1,21 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# 辨識模型（權重不進 git，比照 LPSS-perception；取得方式見 README.md）
+app/src/main/assets/models/*.onnx
+
+# 實機驗證腳本的輸出（logcat、元件樹、截圖）
+artifacts/

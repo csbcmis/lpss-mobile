@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 掃描框與車牌留在圓形遮罩的安全區。 -->
+    <path
+        android:pathData="M30,44V39Q30,35 34,35H41 M67,35H74Q78,35 78,39V44 M30,64V69Q30,73 34,73H41 M67,73H74Q78,73 78,69V64"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M37,43H71Q74,43 74,46V62Q74,65 71,65H37Q34,65 34,62V46Q34,43 37,43Z
+            M37,49H40V56.5H44V59H37Z
+            M45,49H50Q53,49 53,52.5Q53,56 50,56H48V59H45Z M48,51.5V53.5H49.5Q50.5,53.5 50.5,52.5Q50.5,51.5 49.5,51.5Z
+            M54.5,49H62V51.5H57V52.8H62V59H54.5V56.5H59.5V55.2H54.5Z
+            M63.5,49H71V51.5H66V52.8H71V59H63.5V56.5H68.5V55.2H63.5Z" />
+</vector>
